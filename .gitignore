@@ -252,3 +252,4 @@ docs/_build/
 site/
 *.pdf.tmp
 .idea/workspace.xml
+*.xml
