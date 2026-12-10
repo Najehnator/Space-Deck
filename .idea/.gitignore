@@ -1,12 +1,4 @@
-# =====================================================
-# Rymdkartan – .gitignore
-# Täcker JavaScript/TypeScript, Python, Java, verktyg,
-# IDE:er, operativsystem och hemligheter.
-# Lockfiler (package-lock.json, yarn.lock, pnpm-lock.yaml,
-# poetry.lock, gradle.lockfile) ska CHECKAS IN, ignorera dem inte.
-# =====================================================
 
-# ---------- Hemligheter och miljövariabler (VIKTIGAST) ----------
 .env
 .env.*
 !.env.example
@@ -25,7 +17,7 @@ service-account*.json
 .npmrc
 .pypirc
 
-# ---------- Operativsystem ----------
+
 .DS_Store
 .AppleDouble
 .LSOverride
@@ -41,7 +33,7 @@ $RECYCLE.BIN/
 *.swo
 .directory
 
-# ---------- IDE:er och editorer ----------
+
 .idea/
 *.iml
 *.ipr
@@ -62,7 +54,7 @@ nbproject/
 *.sublime-workspace
 *.sublime-project
 
-# ---------- Loggar och tillfälliga filer ----------
+
 *.log
 logs/
 npm-debug.log*
@@ -77,7 +69,7 @@ lerna-debug.log*
 tmp/
 temp/
 
-# ---------- Node.js / JavaScript / TypeScript ----------
+
 node_modules/
 jspm_packages/
 bower_components/
@@ -102,7 +94,7 @@ bower_components/
 .cache-loader/
 .temp/
 
-# Byggkatalogar (frontend/backend)
+
 dist/
 dist-ssr/
 build/
@@ -122,7 +114,7 @@ storybook-static/
 .expo/
 *.local
 
-# Test och täckning
+
 coverage/
 .nyc_output/
 lib-cov/
@@ -133,7 +125,7 @@ playwright/.cache/
 cypress/videos/
 cypress/screenshots/
 
-# ---------- Python ----------
+
 __pycache__/
 *.py[cod]
 *$py.class
@@ -179,7 +171,7 @@ celerybeat.pid
 instance/
 .webassets-cache
 
-# ---------- Java ----------
+
 *.class
 *.jar
 *.war
@@ -217,7 +209,6 @@ bin/
 .springBeans
 .recommenders/
 
-# ---------- Databaser och lokal data ----------
 *.sqlite
 *.sqlite3
 *.db
@@ -230,7 +221,6 @@ redis-data/
 mongo-data/
 data/local/
 
-# ---------- Docker och infrastruktur ----------
 docker-compose.override.yml
 .docker/
 .terraform/
@@ -244,7 +234,6 @@ docker-compose.override.yml
 cache/
 *.cache.json
 
-# ---------- Stora mediafiler (använd Git LFS eller extern lagring) ----------
 *.psd
 *.ai
 *.blend
@@ -254,8 +243,7 @@ cache/
 *.exr
 *.tif
 *.tiff
-# Stora planettexturer: lägg i /public/textures och checka in
-# bara optimerade versioner (.jpg/.webp, < 2 MB), annars Git LFS.
+
 textures/raw/
 assets/raw/
 
