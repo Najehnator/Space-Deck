@@ -1,4 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="PropertiesComponent">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2b24b061-347b-4aae-8c9d-0f61c7bd0ec0" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/se.grupp13.spacedeck/common/config/RestClientConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/se.grupp13.spacedeck/iss/IssController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/se.grupp13.spacedeck/iss/IssService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/se.grupp13.spacedeck/iss/model/IssPosition.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main/java/SpaceDeckApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/se.grupp13.spacedeck/SpaceDeckApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main/java/apod/Test.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/se.grupp13.spacedeck/apod/Test.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main/java/astroid/model/test" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/se.grupp13.spacedeck/astroid/model/test" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main/java/astroid/test" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/se.grupp13.spacedeck/astroid/test" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main/java/common/config/test" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/se.grupp13.spacedeck/common/config/test" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main/java/common/exception/test" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/se.grupp13.spacedeck/common/exception/test" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main/java/common/test" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/se.grupp13.spacedeck/common/test" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main/java/common/web/test" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/se.grupp13.spacedeck/common/web/test" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main/java/iss/test" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/se.grupp13.spacedeck/iss/test" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main/java/spaceweather/model/test" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/se.grupp13.spacedeck/spaceweather/model/test" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main/java/spaceweather/test" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/se.grupp13.spacedeck/spaceweather/test" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main/resources/static/css/test" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/css/test" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main/resources/static/img/tezt" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/img/tezt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main/resources/static/js/test" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/static/js/test" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main/resources/templates/fragments/test" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/templates/fragments/test" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "git-widget-placeholder": "ISS-api"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Systemutvecklare\Webbtjänster\Projekt\Space-Deck\src\main\java\se.grupp13.spacedeck" />
+    </key>
+  </component>
+  <component name="TaskManager">
+    <servers />
+  </component>
 </project>
