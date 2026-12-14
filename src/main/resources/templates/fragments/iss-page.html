@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="sv" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Space Deck - ISS</title>
+
+    <!-- Importerar Leaflet från vårt fragment -->
+    <th:block th:replace="~{fragments/iss :: leaflet}"></th:block>
+
+    <!-- Kartans utseende -->
+    <style>
+        #map {
+            height: 400px;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Space Deck</h1>
+    <h2>ISS-position</h2>
+
+    <!-- Här visas kartan -->
+    <div id="map"></div>
+
+    <!-- JavaScript för kartan -->
+    <script th:src="@{/js/iss.js}"></script>
+
+</body>
+</html>
